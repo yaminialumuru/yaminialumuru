@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Yamini Alumuru! 
 
-<!--
-**yaminialumuru/yaminialumuru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Third-Year Computer Science and Engineering Student at IARE, Hyderabad.
 
-Here are some ideas to get you started:
+💻 Interested in Software Development and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🌱 Currently learning Python, SQL , AI and Data Structures & Algorithms.
+- 🤖 Interested in AI and building practical applications.
+- 🚀 Worked on FaceSense AI – Facial Emotion Recognition and Drowsiness Detection System.
+- 🤝 Open to learning, collaborating and contributing to real-world projects.
+
+### Technical Skills
+- **Programming:** Python
+- **Database:** SQL
+- **Web Technologies:** HTML, CSS
+- **Tools:** Git, GitHub
+- **Core Concepts:** DSA, OOP, Problem Solving
+
+### Projects
+- **FaceSense AI:** Facial emotion recognition and drowsiness detection.
+- **Budget Tracker:** Personal expense tracking web application.
+
+### Connect With Me
+- Email: alumuruyamini@gmail.com
+- GitHub: https://github.com/yaminialumuru
